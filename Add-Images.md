@@ -1,0 +1,1 @@
+Go to [here](https://github.com/memeit-lol/memeit.lol.images#add-images) to learn how to add images.
